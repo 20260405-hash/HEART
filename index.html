@@ -1,1 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>치유 문구</title>
+    <style>
+        body {
+            text-align: center;
+            font-size: 2rem;
+            margin-top: 20%;
+        }
+    </style>
+</head>
+<body>
+    <p id="message">마음을 치유하는 방탄 노래 가사</p>
+    <button onclick="showRandomMessage()">눌러서 확인하기</button>
+
+    <script>
+        function showRandomMessage() {
+            const messages = [
+                "이제는 나 자신을 용서하자 버리기엔 우리 인생은 길어",
+                "겨울이 지나면 다시 봄은 오는거야",
+                "내 실수로 생긴 흉터까지 다 내 별자린데",
+                "멈춰서 고민하지 마 다 쓸데 없어",
+                "답도 없는 고민 고민 그 속에 빠져 있지 마"
+            ];
+            document.getElementById("message").innerText = messages[Math.floor(Math.random() * messages.length)];
+        }
+    </script>
+</body>
+</html>
 
